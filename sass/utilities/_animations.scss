@@ -1,0 +1,92 @@
+@use "./variables" as v;
+
+//Transformaciones 2D
+// .home-sabores .first-child{
+//     transform-origin: top left;
+//     transform: rotate(30deg);
+// }
+
+//Transformaciones 3D
+// El Z que agreg profundidad, simulando vortualmente la perspectiva.
+main{
+    .bari-grid{
+        .bari-card{
+            .flip{
+                perspective: 1000px;
+                &:hover .inner{
+                    transform: rotateY(180deg);
+                }
+                .inner{
+                    transform-style: preserve-3d;
+                    transition: transform 1s ease;
+                    .back{
+                        transform: rotateY(180deg);
+                    }
+                    .front, .back{
+                        backface-visibility:hidden;
+                    }
+                }
+            }
+        }
+    }
+}
+//Keyframes
+@keyframes entrada-hero{
+    from{
+        opacity: 0;
+        transform: translateY(20px);
+
+    }
+    to{
+        opacity: 1;
+         transform: translateY(0);
+    }
+}
+
+@keyframes pulso-texto {
+    0%{
+        transform: scale(1);
+    }
+    25%{
+        transform: scale(0.8);
+    }
+    50%{
+        transform: scale(1.2);
+    }
+    100%{
+         transform: scale(1);
+    }
+}
+
+// .hero-texto{
+//     animation: pulso 2s ease-out;
+// }
+
+//Gradientes
+
+@keyframes desplazar-gradiente{
+
+    0%{
+        background-position: 0% 50%;
+    }
+    50%{
+        background-position: 100% 50%;
+    }
+    100%{
+         background-position: 0% 50%;
+    }
+
+}
+
+.banner-gradiente{
+    min-height: 200px;
+    color:white;
+    background: linear-gradient(270deg,v.$bg-ppal,v.$bg-sec);
+    background-size: 400% 400%;
+    animation: desplazar-gradiente 3s ease infinite;
+}
+//Librerias
+
+.footer ul li:hover{
+    animation: headShake 1s;
+}

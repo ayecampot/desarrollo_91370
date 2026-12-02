@@ -3,12 +3,13 @@
 header{
     position: sticky;
     top: 0;
+    z-index: 1020;
     .logo{
         height: 10vh;
         width: auto;
     }
     .bg-plato-fuerte{
-        background-color: v.$bg-ppal;
+        background-color: v.$bg-sec;
     }
     .navbar.bg-plato-fuerte > .container-fluid{
         position: relative;
@@ -21,10 +22,10 @@ header{
         z-index: 1030;
         width: max-content;
         padding: 2rem;
-        background-color: transparent;
+        background-color: v.$bg-sec;
     }
-    .navbar.bg-plato-fuerte #navbarNav.show{
-        background-color: v.$bg-ppal;
+    .navbar.bg-plato-fuerte #navbarNav.collapsing{
+        transition: none;
     }
     .active{
         font-weight: bolder;

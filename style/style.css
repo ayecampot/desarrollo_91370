@@ -53,13 +53,14 @@ body .whatsapp {
 header {
   position: sticky;
   top: 0;
+  z-index: 1020;
 }
 header .logo {
   height: 10vh;
   width: auto;
 }
 header .bg-plato-fuerte {
-  background-color: #F1FAEE;
+  background-color: #D8E4DF;
 }
 header .navbar.bg-plato-fuerte > .container-fluid {
   position: relative;
@@ -72,10 +73,10 @@ header .navbar.bg-plato-fuerte #navbarNav {
   z-index: 1030;
   width: max-content;
   padding: 2rem;
-  background-color: transparent;
+  background-color: #D8E4DF;
 }
-header .navbar.bg-plato-fuerte #navbarNav.show {
-  background-color: #F1FAEE;
+header .navbar.bg-plato-fuerte #navbarNav.collapsing {
+  transition: none;
 }
 header .active {
   font-weight: bolder;
@@ -172,10 +173,6 @@ main .bari-grid .bari-card {
 main .bari-grid .bari-card .flip {
   width: 100%;
   height: 40vh;
-  perspective: 1000px;
-}
-main .bari-grid .bari-card .flip:hover .inner {
-  transform: rotateY(180deg);
 }
 @media (min-width: 300px) and (max-width: 567px) {
   main .bari-grid .bari-card .flip {
@@ -186,14 +183,11 @@ main .bari-grid .bari-card .flip .inner {
   position: relative;
   width: 100%;
   height: 100%;
-  transition: transform 1s ease;
-  transform-style: preserve-3d;
 }
 main .bari-grid .bari-card .flip .inner .front, main .bari-grid .bari-card .flip .inner .back {
   position: absolute;
   width: 100%;
   height: 100%;
-  backface-visibility: hidden;
   border-radius: 15px;
   overflow: hidden;
 }
@@ -203,7 +197,6 @@ main .bari-grid .bari-card .flip .inner .front img, main .bari-grid .bari-card .
   object-fit: cover;
 }
 main .bari-grid .bari-card .flip .inner .back {
-  transform: rotateY(180deg);
   display: flex;
   justify-content: center;
   align-items: center;
@@ -419,6 +412,70 @@ main .bari-grid .bari-card .flip .inner .back {
   .main-us .grid-img .img-grid {
     width: 75vw;
   }
+}
+
+main .bari-grid .bari-card .flip {
+  perspective: 1000px;
+}
+main .bari-grid .bari-card .flip:hover .inner {
+  transform: rotateY(180deg);
+}
+main .bari-grid .bari-card .flip .inner {
+  transform-style: preserve-3d;
+  transition: transform 1s ease;
+}
+main .bari-grid .bari-card .flip .inner .back {
+  transform: rotateY(180deg);
+}
+main .bari-grid .bari-card .flip .inner .front, main .bari-grid .bari-card .flip .inner .back {
+  backface-visibility: hidden;
+}
+
+@keyframes entrada-hero {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes pulso-texto {
+  0% {
+    transform: scale(1);
+  }
+  25% {
+    transform: scale(0.8);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+@keyframes desplazar-gradiente {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+.banner-gradiente {
+  min-height: 200px;
+  color: white;
+  background: linear-gradient(270deg, #F1FAEE, #D8E4DF);
+  background-size: 400% 400%;
+  animation: desplazar-gradiente 3s ease infinite;
+}
+
+.footer ul li:hover {
+  animation: headShake 1s;
 }
 
 /*# sourceMappingURL=style.css.map */
