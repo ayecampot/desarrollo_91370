@@ -85,7 +85,7 @@ header .active {
 .j-main .jujuy, .j-main .mercado, main .bari {
   width: 100%;
   height: 70vh;
-  background-image: url(../../assets/bari/bariloche.png);
+  background-image: url(../../assets/bari/bariloche.webp);
   background-position: center;
   background-repeat: no-repeat;
   background-size: auto;
@@ -222,7 +222,7 @@ main .bari-grid .bari-card .flip .inner .back {
   gap: 0;
 }
 .j-main .jujuy {
-  background-image: url(../../assets/jujuy/jujuy.png);
+  background-image: url(../../assets/jujuy/jujuy.webp);
 }
 .j-main .mercado {
   margin: 50px 0;

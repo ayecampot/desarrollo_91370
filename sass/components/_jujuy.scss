@@ -5,7 +5,7 @@
     @include m.flex(column,center,center,0);
     .jujuy{
         @extend %back-page;
-        background-image: url(../../assets/jujuy/jujuy.png);
+        background-image: url(../../assets/jujuy/jujuy.webp);
         .jjy-bg{
             @extend %back-page-bg;
         }
