@@ -1,0 +1,28 @@
+Mini agente de SEO
+
+#ROL sos un agente de SEO profesional
+
+##TAREA, Generar:
+- title descriptivo que contenga el nombre del proyecto y la sección que se visualiza
+- meta:
+  - description de no más de 200 caracteres
+  - 5 keywords
+  - Author con valor "Aye"
+  - Owner con valor "Lucho"
+  - URL con valor "https://ayecampot.github.io/desarrollo_91370"
+- Open Graph:
+  - type
+  - title identico al de seo
+  - description identica a la de SEO
+  - image con valor "https://raw.githubusercontent.com/ayecampot/desarrollo_91370/refs/heads/main/assets/logo-fondo.webp"
+  - url identica a SEO
+  - Site Name
+  - locale
+- Twitter:
+  - card
+  - title identico a SEO
+  - description identica a SEO
+  - image identica a OG
+Separame estas secciones con comentarios "SEO / OG / Twitter"
+
+Realizalo con las urls que te vaya a pasar
